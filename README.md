@@ -217,3 +217,9 @@ This disables the timeout and enables auto-recover.
 `sudo systemctl enable cloudflared`<br>
 `sudo systemctl restart cloudflared`<br>
 4. check status: `systemctl status cloudflared`
+
+
+<br>** Troubleshooting DNS records **
+**if you get an error in this step, (1) log in to cloudflare (2) go to the DNS record of your domain (3) go to records (4) and delete the existing root domain record where 'name = @' and 'name = alaminn.com'
+
+*   If you get an error regarding "failed to create record..", go to Cloudflare domain DNS > Records section, and delete the existing root record that has your domain name directly, e.g., "name = alaminn.com"
